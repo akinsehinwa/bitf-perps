@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-30T12:07:10Z",
-  "bar_close_sgt": "Mon 2026-11-30 20:00",
-  "scheduled": false,
+  "as_of": "2026-11-30T16:06:45Z",
+  "bar_close_sgt": "Tue 2026-12-01 00:00",
+  "scheduled": true,
   "signals": []
 }
