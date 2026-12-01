@@ -93,6 +93,23 @@
       "closed_at": "2026-11-20T13:00:00Z",
       "r": 1.4967201354711719,
       "exit_why": "target"
+    },
+    {
+      "symbol": "LTC",
+      "side": "long",
+      "setup": "swing",
+      "entry": 43.33,
+      "stop": 42.01,
+      "target": 45.4,
+      "qty": 322.90000000000003,
+      "paper": true,
+      "hold_h": 96,
+      "fill_ms": 1796108400000,
+      "notional": 13991.257000000001,
+      "risk_usd": 437.4210056000001,
+      "id": 5,
+      "opened_at": "2026-12-01T07:00:00Z",
+      "stage": "1"
     }
   ],
   "history": []
