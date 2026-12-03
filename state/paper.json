@@ -60,10 +60,15 @@
       "t": "2026-12-01T07:00:00Z",
       "sgt": "Tue 01 Dec 15:00 SGT",
       "text": "FILLED #5 swing long LTC at 43.33 (stop 42.01, target 45.40, risk $437)"
+    },
+    {
+      "t": "2026-12-02T22:00:00Z",
+      "sgt": "Thu 03 Dec 06:00 SGT",
+      "text": "CLOSED #5 swing long LTC at 42.01 (stop): -437 USD, -1.00R"
     }
   ],
-  "last_run": "2026-12-02T16:06:39Z",
-  "last_checkin_ms": 1796227200000,
+  "last_run": "2026-12-03T00:07:07Z",
+  "last_checkin_ms": 1796256000000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
