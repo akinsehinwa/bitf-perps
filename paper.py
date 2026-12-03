@@ -9,7 +9,7 @@ Run at every check-in:  PERPS_DIR=state python3 paper.py checkin
   3. the normal scan runs (perps.cmd_scan) and every new ticket becomes a pending paper order.
 Fills go into the bot's journal (state/journal.json) so its guards, stage and daily-loss tracking apply.
 Book: state/paper.json (pending orders, event log). Experiment window in state/experiment.json."""
-import sys, os, json, argparse, datetime as dt
+import sys, os, json, math, argparse, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import perps
 
@@ -79,6 +79,17 @@ def update(cfg, book, j):
                  "target": o["target"], "qty": o["qty"], "paper": True, "hold_h": o["hold_h"], "fill_ms": fill[0]}
             t["notional"] = t["qty"] * t["entry"]
             t["risk_usd"] = t["qty"] * abs(t["entry"] - t["stop"]) + 2 * (c["fee"] + c["side"]) * t["notional"]
+            # guards at fill time: open stops + today's realized loss stay inside the daily guard / open-risk cap
+            room, why = perps.risk_budget(cfg, j["stage"], st["realized"], st["realized_today"], st["open_risk"],
+                                          st["open_notional"], len(st["open"]))
+            if room < t["risk_usd"] - 0.01:
+                lot = perps.instrument(t["symbol"])["lot"]
+                q = math.floor(t["qty"] * max(0.0, room) / t["risk_usd"] / lot + 1e-9) * lot
+                if q < lot:
+                    log(book, fill[0], "CANCELLED %s %s %s: no risk room (%s)" % (o["setup"], o["side"], o["symbol"], why))
+                    continue
+                f = q / t["qty"]; t["qty"] = q; t["notional"] *= f; t["risk_usd"] *= f
+                log(book, fill[0], "TRIMMED %s %s %s to %s (%s)" % (o["setup"], o["side"], o["symbol"], perps.fmt_px(q), why))
             t["id"] = max([x["id"] for x in j["trades"]] or [0]) + 1
             t["opened_at"] = iso(fill[0]); t["stage"] = j["stage"]
             j["trades"].append(t)

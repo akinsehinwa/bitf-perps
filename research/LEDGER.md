@@ -201,3 +201,10 @@
   +0.08, (10,2) +0.27/+0.09R on all 72 (core 10 mixed -0.07..+0.34), 25-40 trades/mo each holding ~7 days (needs
   slots the book does not have). Roll after the cap: +0.02..+0.14R, 100+ legs/mo. WATCH, not adopted.
 - SuperTrend moved to the maybe vault (research/VAULT.md) as PROMISING on user request.
+
+## 2026-12-03 - guard bug: same-batch tickets sized independently (FIXED)
+Scan sized every ticket against current open risk only, so a batch of 3 full-risk tickets (BNB/XRP/SOL shorts, 1.75% each)
+could all fill for 5.25% open risk - above the 4.25% daily guard and, after today's -437 LTC loss, past the firm's 5% daily
+limit if all stopped the same day. Fix: scan counts tickets already printed in the batch against the guards and trims or
+skips later ones; paper fills re-check the guards at fill time. Pending paper orders resized: BNB full, XRP trimmed to
+$813 risk, SOL cancelled.

@@ -1498,6 +1498,7 @@ def cmd_scan(cfg, a):
     cands.sort(key=lambda c: (c[0], c[1]))
     if len(cands) > 1:
         print("Tickets ordered best-first: grade (A+ = 3R+ of room to the next 4h swing), then Q, CRT, swing. Take them all if slots allow.")
+    jst = journal_state(cfg, j); batch_risk = batch_notional = 0.0
     for c in cands:
         t = c[2]
         if repeat(t):
@@ -1505,6 +1506,23 @@ def cmd_scan(cfg, a):
         if len(sigs) >= free:
             print("[%s] %s %s %s skipped: no free slot (max %d open)." % (t["grade"], t["side"], t["symbol"], t["setup"].split()[0], maxo))
             continue
+        # tickets in one batch can all fill: count the ones already printed against the daily guard / open-risk cap
+        if sigs:
+            room, why = risk_budget(cfg, t["stage"], jst["realized"], jst["realized_today"], jst["open_risk"] + batch_risk,
+                                    jst["open_notional"] + batch_notional, len(jst["open"]))
+            if room < t["risk_usd"] - 0.01:
+                lot = instrument(t["symbol"])["lot"]
+                q = math.floor(t["qty"] * max(0.0, room) / t["risk_usd"] / lot + 1e-9) * lot
+                if room <= 0 or q < lot:
+                    print("[%s] %s %s %s skipped: no risk room left after the tickets above (%s)." % (
+                        t["grade"], t["side"], t["symbol"], t["setup"].split()[0], why))
+                    continue
+                f = q / t["qty"]
+                for k in ("qty", "notional", "margin", "risk_usd", "reward_usd", "fees_round_trip"):
+                    t[k] *= f
+                t["qty"] = q
+                t["sized_by"] = "TRIMMED so all tickets above together stay inside the %s" % why.replace("capped by ", "")
+        batch_risk += t["risk_usd"]; batch_notional += t["notional"]
         rm = "clear air (no untouched 4h swing in the way)" if t["room"] is None else "%.1fR to the next untouched 4h swing" % t["room"]
         t["setup"] = "%s | grade %s: %s" % (t["setup"], t["grade"], rm)
         print_ticket(cfg, t, len(sigs) + 1)

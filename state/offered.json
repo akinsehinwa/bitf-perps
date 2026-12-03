@@ -7,5 +7,10 @@
   "ORDI|swing:|short|Fri 2026-11-20 08:00": "2026-11-20T00:07:55Z",
   "RIVER|swing:|short|Fri 2026-11-20 08:00": "2026-11-20T00:07:55Z",
   "ENS|swing:|short|Fri 2026-11-27 20:00": "2026-11-27T12:07:00Z",
-  "LTC|swing:|long|Tue 2026-12-01 08:00": "2026-12-01T00:06:42Z"
+  "LTC|swing:|long|Tue 2026-12-01 08:00": "2026-12-01T00:06:42Z",
+  "BNB|breakout|short|Thu 2026-12-03 20:00": "2026-12-03T12:07:38Z",
+  "XRP|breakout|short|Thu 2026-12-03 20:00": "2026-12-03T12:07:38Z",
+  "SOL|breakout|short|Thu 2026-12-03 20:00": "2026-12-03T12:07:38Z",
+  "LTC|breakout|short|Thu 2026-12-03 20:00": "2026-12-03T12:07:38Z",
+  "LINK|breakout|short|Thu 2026-12-03 20:00": "2026-12-03T12:07:38Z"
 }
