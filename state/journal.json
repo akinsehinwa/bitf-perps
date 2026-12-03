@@ -116,6 +116,40 @@
       "closed_at": "2026-12-02T22:00:00Z",
       "r": -0.9996102354532194,
       "exit_why": "stop"
+    },
+    {
+      "symbol": "BNB",
+      "side": "short",
+      "setup": "breakout",
+      "entry": 516.31,
+      "stop": 532.62,
+      "target": 490.83,
+      "qty": 52.32,
+      "paper": true,
+      "hold_h": 48,
+      "fill_ms": 1796306400000,
+      "notional": 27013.3392,
+      "risk_usd": 874.949871360003,
+      "id": 6,
+      "opened_at": "2026-12-03T14:00:00Z",
+      "stage": "1"
+    },
+    {
+      "symbol": "XRP",
+      "side": "short",
+      "setup": "breakout",
+      "entry": 0.8791,
+      "stop": 0.9068,
+      "target": 0.8359,
+      "qty": 28610.0,
+      "paper": true,
+      "hold_h": 48,
+      "fill_ms": 1796306400000,
+      "notional": 25151.051,
+      "risk_usd": 812.6178408000017,
+      "id": 7,
+      "opened_at": "2026-12-03T14:00:00Z",
+      "stage": "1"
     }
   ],
   "history": []
