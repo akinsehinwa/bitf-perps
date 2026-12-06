@@ -1,34 +1,6 @@
 {
-  "as_of": "2026-12-06T12:08:16Z",
-  "bar_close_sgt": "Sun 2026-12-06 20:00",
+  "as_of": "2026-12-06T16:07:20Z",
+  "bar_close_sgt": "Mon 2026-12-07 00:00",
   "scheduled": false,
-  "signals": [
-    {
-      "symbol": "PEPE",
-      "side": "short",
-      "setup": "swing: leg 0.0000037455 -> 0.0000025132 (7.3 x ATR), 50% 0.0000031293 / 61.8% 0.0000032748 / void past 78.6% 0.0000034818 | grade B: 2.7R to the next untouched 4h swing",
-      "entry": 3.1182e-06,
-      "stop": 3.2976e-06,
-      "target": 2.843e-06,
-      "qty": 2405239000.0,
-      "notional": 7500.016249800001,
-      "margin": 1500.0032499600002,
-      "leverage": 5,
-      "risk_usd": 437.49988959983983,
-      "reward_usd": 655.9217598001599,
-      "fees_round_trip": 6.000012999840001,
-      "rr": 1.5340022296544038,
-      "sized_by": "base 1.75% (stage 1) x mult 1.00 x 0.50 (swing x0.50)",
-      "stage": "1",
-      "firm_hold_limit_days": 7,
-      "time_stop": "Thu 10 Dec 20:08 SGT (96h time stop)",
-      "order": "LIMIT at 0.0000031182 (1h FVG midline), cancel if not filled by Mon 07 Dec 08:00 SGT",
-      "kind": "limit",
-      "expires_ms": 1796601600000,
-      "hold_h": 96,
-      "placed_ms": 1796558400000,
-      "room": 2.717391304347827,
-      "grade": "B"
-    }
-  ]
+  "signals": []
 }
