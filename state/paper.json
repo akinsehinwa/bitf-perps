@@ -92,8 +92,8 @@
       "text": "CLOSED #6 breakout short BNB at 490.83 (target): +1312 USD, +1.50R"
     }
   ],
-  "last_run": "2026-12-06T04:06:24Z",
-  "last_checkin_ms": 1796529600000,
+  "last_run": "2026-12-06T08:06:27Z",
+  "last_checkin_ms": 1796544000000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
