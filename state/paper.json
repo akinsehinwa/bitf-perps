@@ -1,5 +1,19 @@
 {
-  "pending": [],
+  "pending": [
+    {
+      "symbol": "PEPE",
+      "side": "short",
+      "setup": "swing",
+      "entry": 3.1182e-06,
+      "stop": 3.2976e-06,
+      "target": 2.843e-06,
+      "qty": 2405239000.0,
+      "kind": "limit",
+      "expires_ms": 1796601600000,
+      "hold_h": 96,
+      "placed_ms": 1796558400000
+    }
+  ],
   "events": [
     {
       "t": "2026-11-15T12:00:00Z",
@@ -92,8 +106,8 @@
       "text": "CLOSED #6 breakout short BNB at 490.83 (target): +1312 USD, +1.50R"
     }
   ],
-  "last_run": "2026-12-06T08:06:27Z",
-  "last_checkin_ms": 1796544000000,
+  "last_run": "2026-12-06T12:07:00Z",
+  "last_checkin_ms": 1796558400000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }

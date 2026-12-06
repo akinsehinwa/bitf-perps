@@ -275,7 +275,9 @@ def fmt_px(x):
         return "%.2f" % x
     if x >= 1:
         return "%.4f" % x
-    return "%.5f" % x
+    if x >= 0.01 or x <= 0:
+        return "%.5f" % x
+    return "%.*f" % (4 - math.floor(math.log10(x)), x)   # tiny prices (PEPE, SHIB...): 5 significant digits, never "0.00000"
 
 
 # ---------------------------------------------------------------- indicators
