@@ -12,6 +12,32 @@
       "expires_ms": 1796673600000,
       "hold_h": 96,
       "placed_ms": 1796630400000
+    },
+    {
+      "symbol": "XRP",
+      "side": "short",
+      "setup": "swing",
+      "entry": 0.8018,
+      "stop": 0.8301,
+      "target": 0.7579,
+      "qty": 15110.0,
+      "kind": "limit",
+      "expires_ms": 1796688000000,
+      "hold_h": 96,
+      "placed_ms": 1796644800000
+    },
+    {
+      "symbol": "SHIB",
+      "side": "short",
+      "setup": "swing",
+      "entry": 3.322e-06,
+      "stop": 3.419e-06,
+      "target": 3.172e-06,
+      "qty": 4390031000.0,
+      "kind": "limit",
+      "expires_ms": 1796688000000,
+      "hold_h": 96,
+      "placed_ms": 1796644800000
     }
   ],
   "events": [
@@ -131,8 +157,8 @@
       "text": "CLOSED #9 swing short BCH at 188.35 (stop): -392 USD, -1.00R"
     }
   ],
-  "last_run": "2026-12-07T08:06:49Z",
-  "last_checkin_ms": 1796630400000,
+  "last_run": "2026-12-07T12:07:20Z",
+  "last_checkin_ms": 1796644800000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
