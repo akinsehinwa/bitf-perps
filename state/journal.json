@@ -185,6 +185,40 @@
       "closed_at": "2026-12-06T13:00:00Z",
       "r": -1.0003815272478789,
       "exit_why": "stop"
+    },
+    {
+      "symbol": "BCH",
+      "side": "short",
+      "setup": "swing",
+      "entry": 180.23,
+      "stop": 188.35,
+      "target": 165.27,
+      "qty": 47.38,
+      "paper": true,
+      "hold_h": 96,
+      "fill_ms": 1796601600000,
+      "notional": 8539.2974,
+      "risk_usd": 391.5570379200002,
+      "id": 9,
+      "opened_at": "2026-12-07T00:00:00Z",
+      "stage": "1"
+    },
+    {
+      "symbol": "DOGE",
+      "side": "short",
+      "setup": "swing",
+      "entry": 0.04901,
+      "stop": 0.05104,
+      "target": 0.04547,
+      "qty": 196200.0,
+      "paper": true,
+      "hold_h": 96,
+      "fill_ms": 1796601600000,
+      "notional": 9615.761999999999,
+      "risk_usd": 405.9786096000008,
+      "id": 10,
+      "opened_at": "2026-12-07T00:00:00Z",
+      "stage": "1"
     }
   ],
   "history": []
