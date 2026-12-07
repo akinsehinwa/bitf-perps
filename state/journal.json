@@ -225,6 +225,40 @@
       "id": 10,
       "opened_at": "2026-12-07T00:00:00Z",
       "stage": "1"
+    },
+    {
+      "symbol": "XRP",
+      "side": "short",
+      "setup": "swing",
+      "entry": 0.8018,
+      "stop": 0.8301,
+      "target": 0.7579,
+      "qty": 15110.0,
+      "paper": true,
+      "hold_h": 96,
+      "fill_ms": 1796655600000,
+      "notional": 12115.197999999999,
+      "risk_usd": 437.30515839999987,
+      "id": 11,
+      "opened_at": "2026-12-07T15:00:00Z",
+      "stage": "1"
+    },
+    {
+      "symbol": "SHIB",
+      "side": "short",
+      "setup": "swing",
+      "entry": 3.322e-06,
+      "stop": 3.419e-06,
+      "target": 3.172e-06,
+      "qty": 4390031000.0,
+      "paper": true,
+      "hold_h": 96,
+      "fill_ms": 1796655600000,
+      "notional": 14583.682982,
+      "risk_usd": 437.49995338559853,
+      "id": 12,
+      "opened_at": "2026-12-07T15:00:00Z",
+      "stage": "1"
     }
   ],
   "history": []

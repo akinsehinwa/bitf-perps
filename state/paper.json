@@ -12,32 +12,6 @@
       "expires_ms": 1796673600000,
       "hold_h": 96,
       "placed_ms": 1796630400000
-    },
-    {
-      "symbol": "XRP",
-      "side": "short",
-      "setup": "swing",
-      "entry": 0.8018,
-      "stop": 0.8301,
-      "target": 0.7579,
-      "qty": 15110.0,
-      "kind": "limit",
-      "expires_ms": 1796688000000,
-      "hold_h": 96,
-      "placed_ms": 1796644800000
-    },
-    {
-      "symbol": "SHIB",
-      "side": "short",
-      "setup": "swing",
-      "entry": 3.322e-06,
-      "stop": 3.419e-06,
-      "target": 3.172e-06,
-      "qty": 4390031000.0,
-      "kind": "limit",
-      "expires_ms": 1796688000000,
-      "hold_h": 96,
-      "placed_ms": 1796644800000
     }
   ],
   "events": [
@@ -155,10 +129,20 @@
       "t": "2026-12-07T07:00:00Z",
       "sgt": "Mon 07 Dec 15:00 SGT",
       "text": "CLOSED #9 swing short BCH at 188.35 (stop): -392 USD, -1.00R"
+    },
+    {
+      "t": "2026-12-07T15:00:00Z",
+      "sgt": "Mon 07 Dec 23:00 SGT",
+      "text": "FILLED #11 swing short XRP at 0.80180 (stop 0.83010, target 0.75790, risk $437)"
+    },
+    {
+      "t": "2026-12-07T15:00:00Z",
+      "sgt": "Mon 07 Dec 23:00 SGT",
+      "text": "FILLED #12 swing short SHIB at 0.0000033220 (stop 0.0000034190, target 0.0000031720, risk $437)"
     }
   ],
-  "last_run": "2026-12-07T12:07:20Z",
-  "last_checkin_ms": 1796644800000,
+  "last_run": "2026-12-07T16:06:57Z",
+  "last_checkin_ms": 1796659200000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
