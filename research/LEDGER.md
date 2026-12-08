@@ -208,3 +208,11 @@ could all fill for 5.25% open risk - above the 4.25% daily guard and, after toda
 limit if all stopped the same day. Fix: scan counts tickets already printed in the batch against the guards and trims or
 skips later ones; paper fills re-check the guards at fill time. Pending paper orders resized: BNB full, XRP trimmed to
 $813 risk, SOL cancelled.
+
+## 2026-12-08 - Swing: limit already past at the check-in (marketable) - KEEP, note only
+Live tickets PEPE/BCH/DOGE filled at market because price was back past the FVG midline by the check-in.
+Backtest split (ifvg2 G7, CHK 08/12/16/20, 72 coins, 2023-11..2026-12, house fill rules = fill at open when past):
+- limit rests: n=504, +0.084 R/trade, +42.2R
+- already past: n=215, +0.180 planned R/trade (+0.256 on actual risk), +38.6 planned R; better in every year;
+  the further past (up to 1R) the better.
+Decision: do not skip. Ticket prints a NOTE with the real stop distance; strategy.swing.max_past_r stays unset.
