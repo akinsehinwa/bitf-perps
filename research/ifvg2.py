@@ -198,7 +198,8 @@ def run(sym, look=120, minleg=2.0, G=3.0, W=48, V=12, inv=0.786, stop='ext', buf
             px, why = b1[q][4], 'time'
         out.append({'sym': sym, 'side': side, 't_in': b1[n][0], 't_out': b1[q][0] + H, 'exit': why, 'e': e, 'stp': stp,
                     'sig_t': b1[m][0] + H, 'arm_t': b1[m0][0] + H,
-                    'r': (side * (px - e) / e - FRT) / (d / e + FRT), 'stop_frac': d / e})
+                    'r': (side * (px - e) / e - FRT) / (d / e + FRT), 'stop_frac': d / e,
+                    'lim': lim, 'gap_r': side * (b1[q0][1] - lim) / abs(lim - stp)})   # gap_r < 0: price already past the limit at the check-in
         busy = b1[q][0] + H
     return out
 

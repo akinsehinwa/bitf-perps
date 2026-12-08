@@ -1479,6 +1479,15 @@ def cmd_scan(cfg, a):
                     if any(c[2]["symbol"] == s for c in cands):
                         print("SWING %s %s skipped: %s already has a ticket this scan." % (side, s, s))
                         continue
+                    # marketable-limit check: the inversion can be hours old by the check-in, and price may already
+                    # be back past the FVG midline. Then a limit there fills at once at market, nearer the stop.
+                    px = b1[-1][4]; sg = 1 if side == "long" else -1
+                    past_r = max(0.0, -sg * (px - lim) / abs(lim - stp))
+                    if past_r > 0 and sw.get("max_past_r") is not None and past_r > sw["max_past_r"]:
+                        print("SWING %s %s skipped: price %s is already %.2fR past the %s limit (max %.2fR) - it would fill "
+                              "at market with the stop only %.2f%% away." % (side, s, fmt_px(px), past_r, fmt_px(lim),
+                                                                           sw["max_past_r"], 100 * abs(px - stp) / px))
+                        continue
                     t, err = ticket(cfg, j, s, side, lim, stp, None, "swing", sw["risk_mult"],
                                     "swing x%.2f" % sw["risk_mult"], 0.0, sw.get("hold_hours"))
                     if err:
@@ -1486,6 +1495,11 @@ def cmd_scan(cfg, a):
                         continue
                     expiry = local_dt(close_ms + sw["valid_h"] * HOUR_MS, off).strftime("%a %d %b %H:%M SGT")
                     t["order"] = "LIMIT at %s (1h FVG midline), cancel if not filled by %s" % (fmt_px(t["entry"]), expiry)
+                    if past_r > 0:
+                        t["order"] += ("\n    !! MARKETABLE: price %s is already past the limit (%.2fR). The limit fills at once at "
+                                       "about %s; the stop is then %.2f%% away (not %.2f%%) and the loss at stop ~%.0f%% of plan."
+                                       % (fmt_px(px), past_r, fmt_px(px), 100 * abs(px - stp) / px,
+                                          100 * abs(lim - stp) / lim, 100 * abs(px - stp) / abs(lim - stp)))
                     t.update(kind="limit", expires_ms=close_ms + sw["valid_h"] * HOUR_MS, hold_h=sw.get("hold_hours", 96), placed_ms=close_ms)
                     t["setup"] = "swing: leg %s, %s" % (info["leg"], info["zone"])
                     t["room"] = room_r({"h": [x[2] for x in b4], "l": [x[3] for x in b4]}, side, t["entry"], t["stop"])
