@@ -130,10 +130,20 @@
       "t": "2026-12-07T20:00:00Z",
       "sgt": "Tue 08 Dec 04:00 SGT",
       "text": "CANCELLED swing short ETHFI limit at 0.38720: expired unfilled"
+    },
+    {
+      "t": "2026-12-09T16:00:00Z",
+      "sgt": "Thu 10 Dec 00:00 SGT",
+      "text": "CLOSED #10 swing short DOGE at 0.05104 (stop): -406 USD, -1.00R"
+    },
+    {
+      "t": "2026-12-09T15:00:00Z",
+      "sgt": "Wed 09 Dec 23:00 SGT",
+      "text": "CLOSED #11 swing short XRP at 0.83010 (stop): -437 USD, -1.00R"
     }
   ],
-  "last_run": "2026-12-09T12:06:53Z",
-  "last_checkin_ms": 1796817600000,
+  "last_run": "2026-12-09T16:06:01Z",
+  "last_checkin_ms": 1796832000000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
