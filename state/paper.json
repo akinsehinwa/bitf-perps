@@ -1,32 +1,5 @@
 {
-  "pending": [
-    {
-      "symbol": "LINK",
-      "side": "short",
-      "setup": "swing",
-      "entry": 7.681,
-      "stop": 7.866,
-      "target": 7.389,
-      "qty": 2288.8,
-      "kind": "limit",
-      "expires_ms": 1796904000000,
-      "hold_h": 96,
-      "placed_ms": 1796860800000
-    },
-    {
-      "symbol": "CHZ",
-      "side": "short",
-      "setup": "swing",
-      "entry": 0.0073,
-      "stop": 0.00758,
-      "target": 0.00687,
-      "qty": 1530576.0,
-      "kind": "limit",
-      "expires_ms": 1796904000000,
-      "hold_h": 96,
-      "placed_ms": 1796860800000
-    }
-  ],
+  "pending": [],
   "events": [
     {
       "t": "2026-11-15T12:00:00Z",
@@ -167,10 +140,20 @@
       "t": "2026-12-09T15:00:00Z",
       "sgt": "Wed 09 Dec 23:00 SGT",
       "text": "CLOSED #11 swing short XRP at 0.83010 (stop): -437 USD, -1.00R"
+    },
+    {
+      "t": "2026-12-10T12:00:00Z",
+      "sgt": "Thu 10 Dec 20:00 SGT",
+      "text": "CANCELLED swing short LINK limit at 7.6810: expired unfilled"
+    },
+    {
+      "t": "2026-12-10T12:00:00Z",
+      "sgt": "Thu 10 Dec 20:00 SGT",
+      "text": "CANCELLED swing short CHZ limit at 0.0073000: expired unfilled"
     }
   ],
-  "last_run": "2026-12-10T12:06:55Z",
-  "last_checkin_ms": 1796904000000,
+  "last_run": "2026-12-10T16:06:04Z",
+  "last_checkin_ms": 1796918400000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
