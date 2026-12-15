@@ -162,8 +162,8 @@
       "text": "CANCELLED breakout short LINK limit at 6.9670: expired unfilled"
     }
   ],
-  "last_run": "2026-12-15T12:06:35Z",
-  "last_checkin_ms": 1797336000000,
+  "last_run": "2026-12-15T16:05:49Z",
+  "last_checkin_ms": 1797350400000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
