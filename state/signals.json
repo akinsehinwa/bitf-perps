@@ -1,6 +1,35 @@
 {
-  "as_of": "2026-12-14T16:05:58Z",
-  "bar_close_sgt": "Tue 2026-12-15 00:00",
+  "as_of": "2026-12-15T00:06:38Z",
+  "bar_close_sgt": "Tue 2026-12-15 08:00",
   "scheduled": true,
-  "signals": []
+  "signals": [
+    {
+      "symbol": "LINK",
+      "side": "short",
+      "setup": "breakout | grade A: clear air (no untouched 4h swing in the way)",
+      "entry": 6.967,
+      "stop": 7.209,
+      "target": 6.59,
+      "qty": 1767.1000000000001,
+      "notional": 12311.3857,
+      "margin": 2462.27714,
+      "leverage": 5,
+      "risk_usd": 437.4873085600001,
+      "reward_usd": 656.3475914399997,
+      "fees_round_trip": 9.849108560000001,
+      "rr": 1.5578512396694206,
+      "sized_by": "base 1.75% (stage 1) x mult 1.00 x 0.50 (BTC 7-day volatility contracting)",
+      "stage": "1",
+      "firm_hold_limit_days": 7,
+      "time_stop": "Thu 17 Dec 08:05 SGT (48h time stop)",
+      "order": "LIMIT at 6.9667, cancel if not filled by Tue 15 Dec 16:00 SGT",
+      "kind": "limit",
+      "expires_ms": 1797321600000,
+      "hold_h": 48,
+      "placed_ms": 1797292800000,
+      "room": null,
+      "breadth": 1,
+      "grade": "A"
+    }
+  ]
 }
