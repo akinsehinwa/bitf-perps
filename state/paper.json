@@ -192,8 +192,8 @@
       "text": "CLOSED #14 breakout short SOL at 56.30 (stop): -437 USD, -1.00R"
     }
   ],
-  "last_run": "2026-12-18T08:06:33Z",
-  "last_checkin_ms": 1797580800000,
+  "last_run": "2026-12-18T12:06:48Z",
+  "last_checkin_ms": 1797595200000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
