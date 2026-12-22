@@ -14,17 +14,30 @@
       "placed_ms": 1797897600000
     },
     {
-      "symbol": "LDO",
+      "symbol": "AVAX",
       "side": "long",
       "setup": "swing",
-      "entry": 0.2047,
-      "stop": 0.1999,
-      "target": 0.2123,
-      "qty": 88138.0,
+      "entry": 5.73,
+      "stop": 5.622,
+      "target": 5.902,
+      "qty": 3885.9,
       "kind": "limit",
-      "expires_ms": 1797940800000,
+      "expires_ms": 1797955200000,
       "hold_h": 96,
-      "placed_ms": 1797897600000
+      "placed_ms": 1797912000000
+    },
+    {
+      "symbol": "ENA",
+      "side": "long",
+      "setup": "swing",
+      "entry": 0.12116,
+      "stop": 0.11716,
+      "target": 0.12738,
+      "qty": 106780.0,
+      "kind": "limit",
+      "expires_ms": 1797955200000,
+      "hold_h": 96,
+      "placed_ms": 1797912000000
     }
   ],
   "events": [
@@ -217,10 +230,15 @@
       "t": "2026-12-17T08:00:00Z",
       "sgt": "Thu 17 Dec 16:00 SGT",
       "text": "CLOSED #14 breakout short SOL at 56.30 (stop): -437 USD, -1.00R"
+    },
+    {
+      "t": "2026-12-22T00:00:00Z",
+      "sgt": "Tue 22 Dec 08:00 SGT",
+      "text": "FILLED #16 swing long LDO at 0.20340 (stop 0.19990, target 0.21230, risk $323)"
     }
   ],
-  "last_run": "2026-12-22T00:06:42Z",
-  "last_checkin_ms": 1797897600000,
+  "last_run": "2026-12-22T04:06:35Z",
+  "last_checkin_ms": 1797912000000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
