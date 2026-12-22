@@ -1,45 +1,5 @@
 {
-  "pending": [
-    {
-      "symbol": "WLD",
-      "side": "long",
-      "setup": "swing",
-      "entry": 0.2314,
-      "stop": 0.2238,
-      "target": 0.2431,
-      "qty": 56196.0,
-      "kind": "limit",
-      "expires_ms": 1797940800000,
-      "hold_h": 96,
-      "placed_ms": 1797897600000
-    },
-    {
-      "symbol": "APT",
-      "side": "long",
-      "setup": "swing",
-      "entry": 0.3417,
-      "stop": 0.3327,
-      "target": 0.3558,
-      "qty": 47178.100000000006,
-      "kind": "limit",
-      "expires_ms": 1797984000000,
-      "hold_h": 96,
-      "placed_ms": 1797940800000
-    },
-    {
-      "symbol": "BONK",
-      "side": "long",
-      "setup": "swing",
-      "entry": 1.893e-06,
-      "stop": 1.838e-06,
-      "target": 1.979e-06,
-      "qty": 7741300000.0,
-      "kind": "limit",
-      "expires_ms": 1797984000000,
-      "hold_h": 96,
-      "placed_ms": 1797940800000
-    }
-  ],
+  "pending": [],
   "events": [
     {
       "t": "2026-11-15T12:00:00Z",
@@ -255,10 +215,30 @@
       "t": "2026-12-22T08:00:00Z",
       "sgt": "Tue 22 Dec 16:00 SGT",
       "text": "CLOSED #17 swing long AVAX at 5.6220 (stop): -437 USD, -1.00R"
+    },
+    {
+      "t": "2026-12-22T12:00:00Z",
+      "sgt": "Tue 22 Dec 20:00 SGT",
+      "text": "CANCELLED swing long WLD limit at 0.23140: expired unfilled"
+    },
+    {
+      "t": "2026-12-22T12:00:00Z",
+      "sgt": "Tue 22 Dec 20:00 SGT",
+      "text": "FILLED #19 swing long APT at 0.33940 (stop 0.33270, target 0.35580, risk $329)"
+    },
+    {
+      "t": "2026-12-22T12:00:00Z",
+      "sgt": "Tue 22 Dec 20:00 SGT",
+      "text": "FILLED #20 swing long BONK at 0.0000018840 (stop 0.0000018380, target 0.0000019790, risk $368)"
+    },
+    {
+      "t": "2026-12-22T13:00:00Z",
+      "sgt": "Tue 22 Dec 21:00 SGT",
+      "text": "CLOSED #18 swing long ENA at 0.11716 (stop): -391 USD, -1.00R"
     }
   ],
-  "last_run": "2026-12-22T12:06:28Z",
-  "last_checkin_ms": 1797940800000,
+  "last_run": "2026-12-22T16:06:01Z",
+  "last_checkin_ms": 1797955200000,
   "no_catchup_before": 1795737600000,
   "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
 }
