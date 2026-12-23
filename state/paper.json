@@ -1,254 +1,254 @@
 {
-  "pending": [],
-  "events": [
-    {
-      "t": "2026-11-15T12:00:00Z",
-      "sgt": "Sun 15 Nov 20:00 SGT",
-      "text": "CANCELLED crt4h short XRP stop at 0.94250: expired unfilled"
-    },
-    {
-      "t": "2026-11-16T02:00:00Z",
-      "sgt": "Mon 16 Nov 10:00 SGT",
-      "text": "FILLED #1 swing short ASTER at 0.54100 (stop 0.72410, target 0.26520, risk $437)"
-    },
-    {
-      "t": "2026-11-18T00:00:00Z",
-      "sgt": "Wed 18 Nov 08:00 SGT",
-      "text": "FILLED #2 swing short UNI at 5.3150 (stop 5.5360, target 4.9130, risk $395)"
-    },
-    {
-      "t": "2026-11-18T04:00:00Z",
-      "sgt": "Wed 18 Nov 12:00 SGT",
-      "text": "FILLED #3 swing short TAO at 196.35 (stop 201.69, target 187.95, risk $437)"
-    },
-    {
-      "t": "2026-11-18T23:00:00Z",
-      "sgt": "Thu 19 Nov 07:00 SGT",
-      "text": "CLOSED #3 swing short TAO at 187.95 (target): +656 USD, +1.50R"
-    },
-    {
-      "t": "2026-11-19T04:00:00Z",
-      "sgt": "Thu 19 Nov 12:00 SGT",
-      "text": "FILLED #4 swing short SOL at 74.51 (stop 76.77, target 70.98, risk $437)"
-    },
-    {
-      "t": "2026-11-19T16:00:00Z",
-      "sgt": "Fri 20 Nov 00:00 SGT",
-      "text": "CLOSED #2 swing short UNI at 4.9130 (target): +698 USD, +1.77R"
-    },
-    {
-      "t": "2026-11-20T02:00:00Z",
-      "sgt": "Fri 20 Nov 10:00 SGT",
-      "text": "CLOSED #1 swing short ASTER at 0.50670 (time stop): +81 USD, +0.18R"
-    },
-    {
-      "t": "2026-11-20T12:00:00Z",
-      "sgt": "Fri 20 Nov 20:00 SGT",
-      "text": "CANCELLED swing short ORDI limit at 2.8060: expired unfilled"
-    },
-    {
-      "t": "2026-11-20T13:00:00Z",
-      "sgt": "Fri 20 Nov 21:00 SGT",
-      "text": "CLOSED #4 swing short SOL at 70.98 (target): +655 USD, +1.50R"
-    },
-    {
-      "t": "2026-11-28T00:00:00Z",
-      "sgt": "Sat 28 Nov 08:00 SGT",
-      "text": "CANCELLED swing short ENS limit at 3.5980: expired unfilled"
-    },
-    {
-      "t": "2026-12-01T07:00:00Z",
-      "sgt": "Tue 01 Dec 15:00 SGT",
-      "text": "FILLED #5 swing long LTC at 43.33 (stop 42.01, target 45.40, risk $437)"
-    },
-    {
-      "t": "2026-12-02T22:00:00Z",
-      "sgt": "Thu 03 Dec 06:00 SGT",
-      "text": "CLOSED #5 swing long LTC at 42.01 (stop): -437 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-03T12:30:00Z",
-      "sgt": "Thu 03 Dec 20:30 SGT",
-      "text": "RESIZED after guard fix: XRP short qty 28610.0 (risk trimmed to fit the 4.25% daily guard incl. today's -437 LTC loss); SOL short cancelled: no risk room"
-    },
-    {
-      "t": "2026-12-03T14:00:00Z",
-      "sgt": "Thu 03 Dec 22:00 SGT",
-      "text": "FILLED #6 breakout short BNB at 516.31 (stop 532.62, target 490.83, risk $875)"
-    },
-    {
-      "t": "2026-12-03T14:00:00Z",
-      "sgt": "Thu 03 Dec 22:00 SGT",
-      "text": "FILLED #7 breakout short XRP at 0.87910 (stop 0.90680, target 0.83590, risk $813)"
-    },
-    {
-      "t": "2026-12-03T20:00:00Z",
-      "sgt": "Fri 04 Dec 04:00 SGT",
-      "text": "CLOSED #7 breakout short XRP at 0.83590 (target): +1216 USD, +1.50R"
-    },
-    {
-      "t": "2026-12-04T18:00:00Z",
-      "sgt": "Sat 05 Dec 02:00 SGT",
-      "text": "CLOSED #6 breakout short BNB at 490.83 (target): +1312 USD, +1.50R"
-    },
-    {
-      "t": "2026-12-06T12:00:00Z",
-      "sgt": "Sun 06 Dec 20:00 SGT",
-      "text": "FILLED #8 swing short PEPE at 0.0000032440 (stop 0.0000032976, target 0.0000028430, risk $135)"
-    },
-    {
-      "t": "2026-12-06T13:00:00Z",
-      "sgt": "Sun 06 Dec 21:00 SGT",
-      "text": "CLOSED #8 swing short PEPE at 0.0000032976 (stop): -135 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-07T00:00:00Z",
-      "sgt": "Mon 07 Dec 08:00 SGT",
-      "text": "FILLED #9 swing short BCH at 180.23 (stop 188.35, target 165.27, risk $392)"
-    },
-    {
-      "t": "2026-12-07T00:00:00Z",
-      "sgt": "Mon 07 Dec 08:00 SGT",
-      "text": "FILLED #10 swing short DOGE at 0.04901 (stop 0.05104, target 0.04547, risk $406)"
-    },
-    {
-      "t": "2026-12-07T07:00:00Z",
-      "sgt": "Mon 07 Dec 15:00 SGT",
-      "text": "CLOSED #9 swing short BCH at 188.35 (stop): -392 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-07T15:00:00Z",
-      "sgt": "Mon 07 Dec 23:00 SGT",
-      "text": "FILLED #11 swing short XRP at 0.80180 (stop 0.83010, target 0.75790, risk $437)"
-    },
-    {
-      "t": "2026-12-07T15:00:00Z",
-      "sgt": "Mon 07 Dec 23:00 SGT",
-      "text": "FILLED #12 swing short SHIB at 0.0000033220 (stop 0.0000034190, target 0.0000031720, risk $437)"
-    },
-    {
-      "t": "2026-12-07T20:00:00Z",
-      "sgt": "Tue 08 Dec 04:00 SGT",
-      "text": "CANCELLED swing short ETHFI limit at 0.38720: expired unfilled"
-    },
-    {
-      "t": "2026-12-09T16:00:00Z",
-      "sgt": "Thu 10 Dec 00:00 SGT",
-      "text": "CLOSED #10 swing short DOGE at 0.05104 (stop): -406 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-09T15:00:00Z",
-      "sgt": "Wed 09 Dec 23:00 SGT",
-      "text": "CLOSED #11 swing short XRP at 0.83010 (stop): -437 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-10T12:00:00Z",
-      "sgt": "Thu 10 Dec 20:00 SGT",
-      "text": "CANCELLED swing short LINK limit at 7.6810: expired unfilled"
-    },
-    {
-      "t": "2026-12-10T12:00:00Z",
-      "sgt": "Thu 10 Dec 20:00 SGT",
-      "text": "CANCELLED swing short CHZ limit at 0.0073000: expired unfilled"
-    },
-    {
-      "t": "2026-12-11T15:00:00Z",
-      "sgt": "Fri 11 Dec 23:00 SGT",
-      "text": "CLOSED #12 swing short SHIB at 0.0000031720 (target): +647 USD, +1.48R"
-    },
-    {
-      "t": "2026-12-15T08:00:00Z",
-      "sgt": "Tue 15 Dec 16:00 SGT",
-      "text": "CANCELLED breakout short LINK limit at 6.9670: expired unfilled"
-    },
-    {
-      "t": "2026-12-16T18:00:00Z",
-      "sgt": "Thu 17 Dec 02:00 SGT",
-      "text": "FILLED #13 breakout short XRP at 0.72830 (stop 0.75140, target 0.69220, risk $437)"
-    },
-    {
-      "t": "2026-12-16T22:00:00Z",
-      "sgt": "Thu 17 Dec 06:00 SGT",
-      "text": "FILLED #14 breakout short SOL at 54.30 (stop 56.30, target 51.19, risk $437)"
-    },
-    {
-      "t": "2026-12-16T18:00:00Z",
-      "sgt": "Thu 17 Dec 02:00 SGT",
-      "text": "FILLED #15 breakout short ETH at 1332.8 (stop 1387.9, target 1247.5, risk $437)"
-    },
-    {
-      "t": "2026-12-17T02:00:00Z",
-      "sgt": "Thu 17 Dec 10:00 SGT",
-      "text": "CLOSED #15 breakout short ETH at 1387.9 (stop): -437 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-17T07:00:00Z",
-      "sgt": "Thu 17 Dec 15:00 SGT",
-      "text": "CLOSED #13 breakout short XRP at 0.75140 (stop): -438 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-17T08:00:00Z",
-      "sgt": "Thu 17 Dec 16:00 SGT",
-      "text": "CLOSED #14 breakout short SOL at 56.30 (stop): -437 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-22T00:00:00Z",
-      "sgt": "Tue 22 Dec 08:00 SGT",
-      "text": "FILLED #16 swing long LDO at 0.20340 (stop 0.19990, target 0.21230, risk $323)"
-    },
-    {
-      "t": "2026-12-22T04:00:00Z",
-      "sgt": "Tue 22 Dec 12:00 SGT",
-      "text": "FILLED #17 swing long AVAX at 5.7300 (stop 5.6220, target 5.9020, risk $437)"
-    },
-    {
-      "t": "2026-12-22T04:00:00Z",
-      "sgt": "Tue 22 Dec 12:00 SGT",
-      "text": "FILLED #18 swing long ENA at 0.12073 (stop 0.11716, target 0.12738, risk $392)"
-    },
-    {
-      "t": "2026-12-22T06:00:00Z",
-      "sgt": "Tue 22 Dec 14:00 SGT",
-      "text": "CLOSED #16 swing long LDO at 0.19990 (stop): -323 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-22T08:00:00Z",
-      "sgt": "Tue 22 Dec 16:00 SGT",
-      "text": "CLOSED #17 swing long AVAX at 5.6220 (stop): -437 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-22T12:00:00Z",
-      "sgt": "Tue 22 Dec 20:00 SGT",
-      "text": "CANCELLED swing long WLD limit at 0.23140: expired unfilled"
-    },
-    {
-      "t": "2026-12-22T12:00:00Z",
-      "sgt": "Tue 22 Dec 20:00 SGT",
-      "text": "FILLED #19 swing long APT at 0.33940 (stop 0.33270, target 0.35580, risk $329)"
-    },
-    {
-      "t": "2026-12-22T12:00:00Z",
-      "sgt": "Tue 22 Dec 20:00 SGT",
-      "text": "FILLED #20 swing long BONK at 0.0000018840 (stop 0.0000018380, target 0.0000019790, risk $368)"
-    },
-    {
-      "t": "2026-12-22T13:00:00Z",
-      "sgt": "Tue 22 Dec 21:00 SGT",
-      "text": "CLOSED #18 swing long ENA at 0.11716 (stop): -391 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-22T18:00:00Z",
-      "sgt": "Wed 23 Dec 02:00 SGT",
-      "text": "CLOSED #19 swing long APT at 0.33270 (stop): -329 USD, -1.00R"
-    },
-    {
-      "t": "2026-12-22T22:00:00Z",
-      "sgt": "Wed 23 Dec 06:00 SGT",
-      "text": "CLOSED #20 swing long BONK at 0.0000019790 (target): +723 USD, +1.97R"
-    }
-  ],
-  "last_run": "2026-12-23T00:06:29Z",
-  "last_checkin_ms": 1797984000000,
-  "no_catchup_before": 1795737600000,
-  "pause_note": "Scans paused by user Sun 22 Nov ~15:45 SGT until Fri 27 Nov 08:00 SGT; paused check-ins are not replayed."
+ "pending": [],
+ "events": [
+  {
+   "t": "2026-11-15T12:00:00Z",
+   "sgt": "Sun 15 Nov 20:00 SGT",
+   "text": "CANCELLED crt4h short XRP stop at 0.94250: expired unfilled"
+  },
+  {
+   "t": "2026-11-16T02:00:00Z",
+   "sgt": "Mon 16 Nov 10:00 SGT",
+   "text": "FILLED #1 swing short ASTER at 0.54100 (stop 0.72410, target 0.26520, risk $437)"
+  },
+  {
+   "t": "2026-11-18T00:00:00Z",
+   "sgt": "Wed 18 Nov 08:00 SGT",
+   "text": "FILLED #2 swing short UNI at 5.3150 (stop 5.5360, target 4.9130, risk $395)"
+  },
+  {
+   "t": "2026-11-18T04:00:00Z",
+   "sgt": "Wed 18 Nov 12:00 SGT",
+   "text": "FILLED #3 swing short TAO at 196.35 (stop 201.69, target 187.95, risk $437)"
+  },
+  {
+   "t": "2026-11-18T23:00:00Z",
+   "sgt": "Thu 19 Nov 07:00 SGT",
+   "text": "CLOSED #3 swing short TAO at 187.95 (target): +656 USD, +1.50R"
+  },
+  {
+   "t": "2026-11-19T04:00:00Z",
+   "sgt": "Thu 19 Nov 12:00 SGT",
+   "text": "FILLED #4 swing short SOL at 74.51 (stop 76.77, target 70.98, risk $437)"
+  },
+  {
+   "t": "2026-11-19T16:00:00Z",
+   "sgt": "Fri 20 Nov 00:00 SGT",
+   "text": "CLOSED #2 swing short UNI at 4.9130 (target): +698 USD, +1.77R"
+  },
+  {
+   "t": "2026-11-20T02:00:00Z",
+   "sgt": "Fri 20 Nov 10:00 SGT",
+   "text": "CLOSED #1 swing short ASTER at 0.50670 (time stop): +81 USD, +0.18R"
+  },
+  {
+   "t": "2026-11-20T12:00:00Z",
+   "sgt": "Fri 20 Nov 20:00 SGT",
+   "text": "CANCELLED swing short ORDI limit at 2.8060: expired unfilled"
+  },
+  {
+   "t": "2026-11-20T13:00:00Z",
+   "sgt": "Fri 20 Nov 21:00 SGT",
+   "text": "CLOSED #4 swing short SOL at 70.98 (target): +655 USD, +1.50R"
+  },
+  {
+   "t": "2026-11-28T00:00:00Z",
+   "sgt": "Sat 28 Nov 08:00 SGT",
+   "text": "CANCELLED swing short ENS limit at 3.5980: expired unfilled"
+  },
+  {
+   "t": "2026-12-01T07:00:00Z",
+   "sgt": "Tue 01 Dec 15:00 SGT",
+   "text": "FILLED #5 swing long LTC at 43.33 (stop 42.01, target 45.40, risk $437)"
+  },
+  {
+   "t": "2026-12-02T22:00:00Z",
+   "sgt": "Thu 03 Dec 06:00 SGT",
+   "text": "CLOSED #5 swing long LTC at 42.01 (stop): -437 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-03T12:30:00Z",
+   "sgt": "Thu 03 Dec 20:30 SGT",
+   "text": "RESIZED after guard fix: XRP short qty 28610.0 (risk trimmed to fit the 4.25% daily guard incl. today's -437 LTC loss); SOL short cancelled: no risk room"
+  },
+  {
+   "t": "2026-12-03T14:00:00Z",
+   "sgt": "Thu 03 Dec 22:00 SGT",
+   "text": "FILLED #6 breakout short BNB at 516.31 (stop 532.62, target 490.83, risk $875)"
+  },
+  {
+   "t": "2026-12-03T14:00:00Z",
+   "sgt": "Thu 03 Dec 22:00 SGT",
+   "text": "FILLED #7 breakout short XRP at 0.87910 (stop 0.90680, target 0.83590, risk $813)"
+  },
+  {
+   "t": "2026-12-03T20:00:00Z",
+   "sgt": "Fri 04 Dec 04:00 SGT",
+   "text": "CLOSED #7 breakout short XRP at 0.83590 (target): +1216 USD, +1.50R"
+  },
+  {
+   "t": "2026-12-04T18:00:00Z",
+   "sgt": "Sat 05 Dec 02:00 SGT",
+   "text": "CLOSED #6 breakout short BNB at 490.83 (target): +1312 USD, +1.50R"
+  },
+  {
+   "t": "2026-12-06T12:00:00Z",
+   "sgt": "Sun 06 Dec 20:00 SGT",
+   "text": "FILLED #8 swing short PEPE at 0.0000032440 (stop 0.0000032976, target 0.0000028430, risk $135)"
+  },
+  {
+   "t": "2026-12-06T13:00:00Z",
+   "sgt": "Sun 06 Dec 21:00 SGT",
+   "text": "CLOSED #8 swing short PEPE at 0.0000032976 (stop): -135 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-07T00:00:00Z",
+   "sgt": "Mon 07 Dec 08:00 SGT",
+   "text": "FILLED #9 swing short BCH at 180.23 (stop 188.35, target 165.27, risk $392)"
+  },
+  {
+   "t": "2026-12-07T00:00:00Z",
+   "sgt": "Mon 07 Dec 08:00 SGT",
+   "text": "FILLED #10 swing short DOGE at 0.04901 (stop 0.05104, target 0.04547, risk $406)"
+  },
+  {
+   "t": "2026-12-07T07:00:00Z",
+   "sgt": "Mon 07 Dec 15:00 SGT",
+   "text": "CLOSED #9 swing short BCH at 188.35 (stop): -392 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-07T15:00:00Z",
+   "sgt": "Mon 07 Dec 23:00 SGT",
+   "text": "FILLED #11 swing short XRP at 0.80180 (stop 0.83010, target 0.75790, risk $437)"
+  },
+  {
+   "t": "2026-12-07T15:00:00Z",
+   "sgt": "Mon 07 Dec 23:00 SGT",
+   "text": "FILLED #12 swing short SHIB at 0.0000033220 (stop 0.0000034190, target 0.0000031720, risk $437)"
+  },
+  {
+   "t": "2026-12-07T20:00:00Z",
+   "sgt": "Tue 08 Dec 04:00 SGT",
+   "text": "CANCELLED swing short ETHFI limit at 0.38720: expired unfilled"
+  },
+  {
+   "t": "2026-12-09T16:00:00Z",
+   "sgt": "Thu 10 Dec 00:00 SGT",
+   "text": "CLOSED #10 swing short DOGE at 0.05104 (stop): -406 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-09T15:00:00Z",
+   "sgt": "Wed 09 Dec 23:00 SGT",
+   "text": "CLOSED #11 swing short XRP at 0.83010 (stop): -437 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-10T12:00:00Z",
+   "sgt": "Thu 10 Dec 20:00 SGT",
+   "text": "CANCELLED swing short LINK limit at 7.6810: expired unfilled"
+  },
+  {
+   "t": "2026-12-10T12:00:00Z",
+   "sgt": "Thu 10 Dec 20:00 SGT",
+   "text": "CANCELLED swing short CHZ limit at 0.0073000: expired unfilled"
+  },
+  {
+   "t": "2026-12-11T15:00:00Z",
+   "sgt": "Fri 11 Dec 23:00 SGT",
+   "text": "CLOSED #12 swing short SHIB at 0.0000031720 (target): +647 USD, +1.48R"
+  },
+  {
+   "t": "2026-12-15T08:00:00Z",
+   "sgt": "Tue 15 Dec 16:00 SGT",
+   "text": "CANCELLED breakout short LINK limit at 6.9670: expired unfilled"
+  },
+  {
+   "t": "2026-12-16T18:00:00Z",
+   "sgt": "Thu 17 Dec 02:00 SGT",
+   "text": "FILLED #13 breakout short XRP at 0.72830 (stop 0.75140, target 0.69220, risk $437)"
+  },
+  {
+   "t": "2026-12-16T22:00:00Z",
+   "sgt": "Thu 17 Dec 06:00 SGT",
+   "text": "FILLED #14 breakout short SOL at 54.30 (stop 56.30, target 51.19, risk $437)"
+  },
+  {
+   "t": "2026-12-16T18:00:00Z",
+   "sgt": "Thu 17 Dec 02:00 SGT",
+   "text": "FILLED #15 breakout short ETH at 1332.8 (stop 1387.9, target 1247.5, risk $437)"
+  },
+  {
+   "t": "2026-12-17T02:00:00Z",
+   "sgt": "Thu 17 Dec 10:00 SGT",
+   "text": "CLOSED #15 breakout short ETH at 1387.9 (stop): -437 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-17T07:00:00Z",
+   "sgt": "Thu 17 Dec 15:00 SGT",
+   "text": "CLOSED #13 breakout short XRP at 0.75140 (stop): -438 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-17T08:00:00Z",
+   "sgt": "Thu 17 Dec 16:00 SGT",
+   "text": "CLOSED #14 breakout short SOL at 56.30 (stop): -437 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-22T00:00:00Z",
+   "sgt": "Tue 22 Dec 08:00 SGT",
+   "text": "FILLED #16 swing long LDO at 0.20340 (stop 0.19990, target 0.21230, risk $323)"
+  },
+  {
+   "t": "2026-12-22T04:00:00Z",
+   "sgt": "Tue 22 Dec 12:00 SGT",
+   "text": "FILLED #17 swing long AVAX at 5.7300 (stop 5.6220, target 5.9020, risk $437)"
+  },
+  {
+   "t": "2026-12-22T04:00:00Z",
+   "sgt": "Tue 22 Dec 12:00 SGT",
+   "text": "FILLED #18 swing long ENA at 0.12073 (stop 0.11716, target 0.12738, risk $392)"
+  },
+  {
+   "t": "2026-12-22T06:00:00Z",
+   "sgt": "Tue 22 Dec 14:00 SGT",
+   "text": "CLOSED #16 swing long LDO at 0.19990 (stop): -323 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-22T08:00:00Z",
+   "sgt": "Tue 22 Dec 16:00 SGT",
+   "text": "CLOSED #17 swing long AVAX at 5.6220 (stop): -437 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-22T12:00:00Z",
+   "sgt": "Tue 22 Dec 20:00 SGT",
+   "text": "CANCELLED swing long WLD limit at 0.23140: expired unfilled"
+  },
+  {
+   "t": "2026-12-22T12:00:00Z",
+   "sgt": "Tue 22 Dec 20:00 SGT",
+   "text": "FILLED #19 swing long APT at 0.33940 (stop 0.33270, target 0.35580, risk $329)"
+  },
+  {
+   "t": "2026-12-22T12:00:00Z",
+   "sgt": "Tue 22 Dec 20:00 SGT",
+   "text": "FILLED #20 swing long BONK at 0.0000018840 (stop 0.0000018380, target 0.0000019790, risk $368)"
+  },
+  {
+   "t": "2026-12-22T13:00:00Z",
+   "sgt": "Tue 22 Dec 21:00 SGT",
+   "text": "CLOSED #18 swing long ENA at 0.11716 (stop): -391 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-22T18:00:00Z",
+   "sgt": "Wed 23 Dec 02:00 SGT",
+   "text": "CLOSED #19 swing long APT at 0.33270 (stop): -329 USD, -1.00R"
+  },
+  {
+   "t": "2026-12-22T22:00:00Z",
+   "sgt": "Wed 23 Dec 06:00 SGT",
+   "text": "CLOSED #20 swing long BONK at 0.0000019790 (target): +723 USD, +1.97R"
+  }
+ ],
+ "last_run": "2026-12-23T00:06:29Z",
+ "last_checkin_ms": 1797984000000,
+ "no_catchup_before": 1797998327535,
+ "pause_note": "Scanner and paper ledger stopped by user Wed 23 Dec 2026 ~12:00 SGT. Final paper book: $51,389, flat, nothing open or pending. Check-ins from the stop onward are not replayed if restarted."
 }
